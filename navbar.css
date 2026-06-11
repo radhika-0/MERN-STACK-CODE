@@ -1,0 +1,29 @@
+#system{
+    height: 50px;
+    border: 5px solid;
+    background-color: pink;
+    justify-content: space-between;
+    display: flex;
+}
+#radhu{
+    display: flex;
+    gap: 7px;
+    cursor: pointer;
+    align-items: center;
+}
+#button{
+    margin-right: 5px;
+    border: 5px;
+    display: flex;
+    align-items: center;
+}
+.vansh{
+    display: flex;
+    margin-left: 5px;
+}
+#contact{
+    border-radius: 7px;
+}
+#logo{
+    border-radius: 50px;
+}
