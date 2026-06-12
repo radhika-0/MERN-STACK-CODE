@@ -76,3 +76,5 @@ addition(8,4);
 
 const welcome=()=>{console.log("welcome to our website");}
 welcome();
+
+//string interpolation

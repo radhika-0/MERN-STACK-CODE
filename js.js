@@ -40,5 +40,12 @@ console.log("my name is " + name,", i am from "+ vs);
 
 name="radhika";
 let name2 = "DAV college";
-console.log("i am "+name ," ,my college is " + name")
+console.log("i am "+name ," ,my college is " + name);
+
+
+
+console.log("my name is"+name);
+
+//sting interpolation
+console.log(`my name is ${name}.My age is ${age}`);
 
